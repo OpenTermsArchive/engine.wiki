@@ -1,5 +1,3 @@
-# Usual noise
-
 Generally speaking, noises are unwanted content in versions. At the moment we found three types of noise.
 
 ### Irrelevant content
