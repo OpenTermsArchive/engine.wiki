@@ -36,6 +36,13 @@ Some documents, when fetched, strongly differ from their Web counterpart, becaus
     ]
   }
   ```
+* [WeChatOpenPlatform operating rules](https://mp.weixin.qq.com/cgi-bin/announce?action=getannouncement&announce_id=1512986091&version=1&lang=enEN&platform=2)
+```
+"operatingRules": {
+  "location": "https://mp.weixin.qq.com/cgi-bin/announce?action=getannouncement&announce_id=1512986091&version=1&lang=enEN&platform=2",
+  "contentSelector": ".mp-body"
+}
+```
 # Multi-pages documents
 
 Some documents are divided between multiple web pages.
