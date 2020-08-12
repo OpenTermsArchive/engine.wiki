@@ -49,3 +49,6 @@ Some documents are divided between multiple web pages.
 
 * Facebook documents : 
   * https://www.facebook.com/communitystandards
+* Google documents :
+  * AdImplementationPolicies : https://support.google.com/adsense/answer/1346295?hl=en&ref_topic=1271508
+  
