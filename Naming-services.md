@@ -1,6 +1,6 @@
 This wiki page presents practical guidelines, is edited collaboratively and is not normative. Normative constraints are exposed in the `CONTRIBUTING.md` file and their evolution has to be reviewed. Feel free to edit this page as you encounter new cases and you learn new ways! 🙂
 
-## Finding service names
+## Service name
 
 ### Casing
 
@@ -9,11 +9,7 @@ This wiki page presents practical guidelines, is edited collaboratively and is n
 - If it is still ambiguous, rely on Wikipedia as a source. However, make sure to differentiate the _service_ from the _provider_ company's name. Example with “DeviantArt”, a service (which used to be stylized deviantArt until 2014) by the limited liability company “deviantArt”:
 ![deviantArt search](https://user-images.githubusercontent.com/222463/91416936-5b98f500-e850-11ea-80fe-a50be27356e3.png)
 
-### Domain name extensions
-
-- We allow domain name extensions when they are part of the service name, as referenced in the terms or “about” pages. Examples: `Last.fm`, `historielærer.dk`…
-
-## Practical guidelines to derive the ID from the service name
+## Service ID
 
 ### Normalisation
 
