@@ -1,5 +1,3 @@
-# Exploration autour des performances de la régénération des `versions` depuis les `snapshots`
-
 ## Problème
 
 Le dépot Versions a plusieurs finalités :
