@@ -22,4 +22,8 @@ Time of implementation: ⭐ ⭐ ▶️ Some models such as [`doc2vec`](https://r
 
 Time of implementation: ❓ ▶️  This would be much more exploratory.
 
-💡 : do certain service providers tend to perform the same kind of updates at the same time ? can we correlate some changes with some well-identified exogenous events (e.g. Covid crisis, a new legislation, etc.) and measure the average time it takes each service provider to perform a CGU update in response to these events ?
+💡 : do certain service providers tend to perform the same kind of updates at the same time? can we correlate some changes with some well-identified exogenous events (e.g. Covid crisis, a new legislation, etc.) and measure the average time it takes each service provider to perform a CGU update in response to these events?
+
+## Detect unofficial vs official changes
+
+💡 : Some changes are applied “officially” and modify the “last updated” date. Some changes are applied, yet are not detectable by the end user if they don't use _CGUs_. How often are terms updated without the users' knowledge? In which proportion? Do “official” changes always correlate with “significant” changes?
