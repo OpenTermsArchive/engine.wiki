@@ -9,6 +9,7 @@
 - Google AdSense modifie sa  politique d’utilisation afin d’y inclure une mention relative aux « pratiques trompeuses coordonnées » : https://github.com/ambanum/CGUs-versions/commit/c62b7
 - TikTok se réfère aux standards de sa communauté pour offrir à ses utilisateurs l'opportunité de signaler un contenu qui serait estimé inapproprié et irait à leur rencontre : https://github.com/ambanum/CGUs-versions/commit/0d2f0386
 - Google AdSense exige un minimum de contenu sur les sites de destination des publicités : https://twitter.com/matti_sg/status/1313095430650163202
+- Google Play modifie ses conditions d'usage pour les développeurs et indique désormais s'appuyer sur les clauses contractuelles types de la Commission européenne pour les transferts de données à caractère personnel en dehors de l'espace économique européen vers des pays qui ne sont pas couverts par une décision d'adéquation (comme les les États-Unis). : https://github.com/ambanum/CGUs-versions/commit/a6467f44092d28adefb78687a0988202aac62f0f
 
 ### Utile pour les forces de l'ordre
 
