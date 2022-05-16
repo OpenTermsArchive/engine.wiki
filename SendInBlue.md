@@ -25,3 +25,16 @@ Voir la doc à ce sujet : https://help.sendinblue.com/hc/fr/articles/36001954088
 Une page est fournie par défaut (exemple : https://sibforms.com/serve/confirmation/subscription/MUIEAC3lu4aHYGZiJSklOXqZ-vD1IJiaXmMYDR1_c6x_OlayPZUTAbM1p_eC7-O1d6lfOwrpEPd9P_mqJjwcnZEUWZ14K1TWhCRt91vvUKmnMK2gBYF8xFGKkyu5h_QNY960c17HFTSfKsROyycK0r7-zle24CYW6d-HQZVj2UVNqpdGbi1BbrXOVn_Eys5e88oXAJYL-McqTlBigb9-k-UyaxWVg2Bq3kEPgqghs6WgOM49). On peut éditer les textes dans SIB mais son style n’est pas modifiable.
 
 Il est possible de paramétrer une page de son choix (ce qui permet de la personnaliser). Imaginons par exemple une url de ce type : https://www.opentermsarchives.org/subscription/success
+
+## Quelques règles de design
+
+### 1/ Utilisation des différents layout
+
+Les emails transactionnels et les formulaires utilisent un layout "blanc" et les contenus écrits par des humains (par exemple les Mémos ou les invitations aux démos) utilisent un layout "noir".
+
+### 2/ Consitance des styles
+
+Pour faciliter la consistance des styles des campagnes emails, il faut toujours dupliquer le brouilllon disponible correspondant au type de mail que vous souhaitez envoyer. Pensez à reporter les évolutions apportées au template sur le brouillon correspondant et dans toutes les langues.
+
+
+
