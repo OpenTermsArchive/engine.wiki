@@ -43,17 +43,14 @@ Pour faciliter la cohérence des styles des campagnes emails, il faut toujours d
 
 ### Format
 
-#### Titre
-#### Service · Document · Date de modification
-#### Corps du texte
-
-- Description des changements au passé composé (par exemple « a ajouté », « a retiré »…).
-- Lien systématique vers le diff sur le verbe d’action. Titre du lien : « Voir le changement ». On évite les verbes « annoncer » et équivalents, car la plupart du temps les changements détectés ne sont justement pas annoncés.
-- Citations bienvenues, mais on essaie de minimiser leur longueur car le texte juridique est souvent très verbeux.
-- Mettre en gras le point le plus important.
-- Ne pas mettre les citations en italique.
-- Pour la version anglaise, chercher les citations dans la version originale.
-
-#### Contextualisation
-
-- Corps du texte optionnel dans un nouveau paragraphe : contextualisation avec liens externes, vers les sources les plus autoritatives possible.
+- **Titre**
+- _Service · Document · Date de modification_
+- Corps du texte
+    - Description des changements au passé composé (par exemple « a ajouté », « a retiré »…).
+    - Lien systématique vers le diff sur le verbe d’action. Titre du lien : « Voir le changement ». On évite les verbes « annoncer » et équivalents, car la plupart du temps les changements détectés ne sont justement pas annoncés.
+    - Citations bienvenues, mais on essaie de minimiser leur longueur car le texte juridique est souvent très verbeux.
+    - Mettre en gras le point le plus important.
+    - Ne pas mettre les citations en italique.
+    - Pour la version anglaise, chercher les citations dans la version originale.
+- Contextualisation (optionnel)
+    - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes, vers les sources les plus autoritatives possible.
