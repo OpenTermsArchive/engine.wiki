@@ -1,3 +1,1 @@
-Welcome to the CGUs wiki!
-
-[[Usual noise]]
+Navigate with the index links to the right of this page ➡️ 
