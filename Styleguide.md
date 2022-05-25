@@ -54,3 +54,14 @@ Pour faciliter la cohérence des styles des campagnes emails, il faut toujours d
     - Pour la version anglaise, chercher les citations dans la version originale.
 - Contextualisation (optionnel)
     - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes, vers les sources les plus autoritatives possible.
+
+## Convention universelle de rédaction des tweets présentant les changements signifiants détectés par OTA-bot
+- Si le changement concerne un document en anglais, il est nécessaire de tweeter en anglais et en français.
+- Si le service en ligne concerné par la détection possède un compte twitter, il est préférable de l’identifier dans le corps du tweet et/ou dans l’illustration.
+- Ouvrir le message par un emoji en rapport avec le changement détecté. Si le tweet est écrit dans les deux langues, mettre deux emojis similaires mais différents dans la mesure du possible.
+- Favoriser la vue « rich diff » de GitHub pour la capture d’écran servant à illustrer le changement. Pour une meilleure visibilité, agrandir le texte ou réduire la fenêtre avant de faire la capture d’écran. Cela permettra de circonscrire la largeur de l’image.
+Répondre au tweet exposant le changement avec un lien direct vers la page présentant ledit changement sur Github.
+- Lorsque le changement présenté fait écho à une décision de justice, à celle d’une autorité administrative indépendante ou celle d’une organisation internationale, identifier le compte de l’association (s’il s’agit d’une asso) à l’origine de la poursuite judiciaire et/ou de l’aai, de l’organisation internationale. 
+- Ne pas hésiter à apporter du contexte au changement présenté avec le renvoi vers un article de presse en ligne si la situation le permet. 
+- Si le changement détecté est susceptible de concerner une communauté d’utilisateurs actifs sur Twitter, veiller à employer des hashtags utilisés par ladite communauté. e.g https://twitter.com/OpenTerms/status/1524777316034953217?s=20&t=CO7MP39f4uZfftob7XzBQg
+
