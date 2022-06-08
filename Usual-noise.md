@@ -155,3 +155,52 @@ export function cleanUrls(document) {
   });
 }
 ```
+---
+
+### Email Adresse Obfuscation blink
+
+Some services use [Cloudflare Email Address Obfuscation](https://support.cloudflare.com/hc/en-us/articles/200170016-What-is-Email-Address-Obfuscation-) to help in spam prevention by hiding email addresses from harvesters and others bots while remaining visible to the site visitors.
+
+If we don't wait until the document is loaded and scripts are executed we can record the following type of blink.
+
+#### Exemple of recorded blink
+
+**HTML file**
+```html
+<a href="mailto:dpo.airmalta@airmalta.com">dpo.airmalta@airmalta.com</a>
+```
+
+**Recorded blink on Markdown file**
+
+2 successive versions of Markdown recorded versions.
+
+```markdown
+[dpo.a\[email protected\]](https://airmalta.com/cdn-cgi/l/email-protection#removed).
+```
+
+```markdown
+[\[email protected\]](https://airmalta.com/cdn-cgi/l/email-protection#removed).
+```
+
+**Wished Markdown file**
+```
+[dpo.airmalta\[email protected\]](https://airmalta.com/cdn-cgi/l/email-protection#removed).
+```
+
+#### Solution
+
+Add `executeClientScript: true` in your declaration file.
+
+```json
+{
+  "name": "Air Malta",
+  "documents": {
+    "Privacy Policy": {
+      "fetch": "...",
+      "select": "...",
+      "remove": "...",
+      "executeClientScript": true
+    }
+  }
+}
+```
