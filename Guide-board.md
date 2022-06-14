@@ -1,0 +1,14 @@
+This page lists the guides the Open Terms Archive Core Team created for itself, in the form of a [Guide Board](https://mattischneider.fr/agile/guide-board/paper.pdf).
+
+## Iteration ending 14/06/2022
+
+### Extract refactors
+
+In order to ease reviews and thus decrease cycle time, we extract refactors in their own commits in the same branch.
+
+![Extract refactors](https://user-images.githubusercontent.com/222463/173554829-e5bd86cc-34f4-44eb-9be3-a99c2465c5dd.jpg)
+
+### No ninja commits
+
+In order to minimise change requests and thus decrease cycle time, we extract changes that are not related to the story the branch is supposed to implement into their own pull request.
+
