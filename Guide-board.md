@@ -12,3 +12,5 @@ In order to ease reviews and thus decrease cycle time, we extract refactors in t
 
 In order to minimise change requests and thus decrease cycle time, we extract changes that are not related to the story the branch is supposed to implement into their own pull request.
 
+![IMG_20220614_121958](https://user-images.githubusercontent.com/1098708/173555704-4323080f-4952-4fbc-9585-4f88d81b2793.jpg)
+
