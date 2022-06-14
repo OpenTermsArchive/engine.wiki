@@ -4,7 +4,7 @@ This page lists the guides the Open Terms Archive Core Team created for itself, 
 
 ### Extract refactors
 
-In order to ease reviews and thus decrease cycle time, we extract refactors in their own commits in the same branch.
+In order to ease reviews and thus decrease cycle time, we extract refactors in their own commits in the same branch, starting their message with “Refactor” to highlight them for reviewers.
 
 ![Extract refactors](https://user-images.githubusercontent.com/222463/173554829-e5bd86cc-34f4-44eb-9be3-a99c2465c5dd.jpg)
 
