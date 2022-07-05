@@ -14,3 +14,45 @@ In order to minimise change requests and thus decrease cycle time, we extract ch
 
 ![IMG_20220614_121958](https://user-images.githubusercontent.com/1098708/173555704-4323080f-4952-4fbc-9585-4f88d81b2793.jpg)
 
+## Iteration ending 05/07/2022
+
+### Application for funding
+
+- Inform our partners of the intention to apply.
+- Obtain application details before starting to apply.
+- Explain the responsibility of porting.
+
+### Versions tracking and Twitter publication
+
+15 minutes of drafting committee per day: 11:45 -> 12:00.
+
+### Commit messages
+
+Apply the usual writing rules to the cases:
+- Corrections after reviews.
+- Merge via GitHub.
+
+### Review after force push
+
+Add `fixup!`commits and rebase and force push only after approval
+
+### Handling specific cases of document tracking issues
+
+- Apply a tag.
+- Open an issue for not transient cases.
+
+### Dependencies update
+
+Only update dependencies when they solve a functional problem or provide a functionality required from a business point of view.
+
+### Conflict over a PR suggestion
+
+Use the merge upstream + merge strategy in case of conflicts on an PR.
+
+### GitHub Suggestion feature
+
+Only use the `suggestion' feature in PR reviews if they can actually be committed.
+
+### RFC
+
+Explore cases of error in the proposals issued for the RFC before its closure.
