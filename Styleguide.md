@@ -57,9 +57,12 @@ Pour faciliter la cohérence des styles des campagnes emails, il faut toujours d
 
 ## Convention universelle de rédaction des tweets présentant les changements signifiants détectés par OTA-bot
 - Si le changement concerne un document en anglais, il est nécessaire de tweeter en anglais et en français.
-- Si le service en ligne concerné par la détection possède un compte twitter, il est préférable de l’identifier dans le corps du tweet et/ou dans l’illustration.
-- Ouvrir le message par un emoji en rapport avec le changement détecté. Si le tweet est écrit dans les deux langues, mettre deux emojis similaires mais différents dans la mesure du possible.
-- Favoriser la vue « rich diff » de GitHub pour la capture d’écran servant à illustrer le changement. Pour une meilleure visibilité, agrandir le texte ou réduire la fenêtre avant de faire la capture d’écran. Cela permettra de circonscrire la largeur de l’image. Répondre au tweet exposant le changement avec un lien direct vers la page présentant ledit changement sur Github.
+- Si le service en ligne concerné par la détection possède un compte twitter, il est préférable de l’identifier dans le corps du tweet et/ou dans l’illustration. S’il n’existe pas de compte pertinent, utiliser le nom du service accompagné d’un #.
+- Si le changement est susceptible d’être repris et partagé par des personnalités publiques, des organisations de la société civile ou des médias, tagger les comptes dans l’illustration. S’il est impossible de tagger certains comptes, pinger les comptes visés en réponse au tweet. 
+- Ouvrir le message par un emoji en rapport avec le changement détecté. Si le tweet est écrit dans les deux langues, mettre le même émoji pour les deux.
+- Favoriser la vue « rich diff » de GitHub pour la capture d’écran servant à illustrer le changement. Pour une meilleure visibilité, agrandir le texte ou réduire la fenêtre avant de faire la capture d’écran. Cela permettra de circonscrire la largeur de l’image. 
+- Après un retour de ligne, conclure le tweet par #TermsSpotting. Si le changement détecté est susceptible de concerner une communauté d’utilisateurs actifs sur Twitter, veiller à employer des hashtags utilisés par ladite communauté. e.g https://twitter.com/OpenTerms/status/1524777316034953217?s=20&t=CO7MP39f4uZfftob7XzBQg
+- Insérer enfin le lien redirigeant vers le changement présenté après un retour de ligne. Si le changement est conséquent, copier le lien depuis la balise latérale au niveau du changement visible dans l’illustration.
 - Lorsque le changement présenté fait écho à une décision de justice, à celle d’une autorité administrative indépendante ou celle d’une organisation internationale, identifier le compte de l’association (s’il s’agit d’une asso) à l’origine de la poursuite judiciaire et/ou de l’aai, de l’organisation internationale.
 - Ne pas hésiter à apporter du contexte au changement présenté avec le renvoi vers un article de presse en ligne si la situation le permet.
- Si le changement détecté est susceptible de concerner une communauté d’utilisateurs actifs sur Twitter, veiller à employer des hashtags utilisés par ladite communauté. e.g https://twitter.com/OpenTerms/status/1524777316034953217?s=20&t=CO7MP39f4uZfftob7XzBQg
+- Veiller au bon emploi des guillemets. En anglais, les guillemets sont “ ” et en français les guillemets sont « ».
