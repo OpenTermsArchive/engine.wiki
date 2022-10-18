@@ -57,7 +57,7 @@ Pour faciliter la cohérence des styles des campagnes emails, il faut toujours d
 
 ## Convention universelle de rédaction des tweets présentant les changements signifiants détectés par OTA-bot
 - Si le changement concerne un document en anglais, il est nécessaire de tweeter en anglais et en français.
-- Si le service en ligne concerné par la détection possède un compte twitter, il est préférable de l’identifier dans le corps du tweet et/ou dans l’illustration. S’il n’existe pas de compte pertinent, utiliser le nom du service accompagné d’un #.
+- Utiliser le nom du service accompagné d’un #.
 - Si le changement est susceptible d’être repris et partagé par des personnalités publiques, des organisations de la société civile ou des médias, tagger les comptes dans l’illustration. S’il est impossible de tagger certains comptes, pinger les comptes visés en réponse au tweet. 
 - Ouvrir le message par un emoji en rapport avec le changement détecté. Si le tweet est écrit dans les deux langues, mettre le même émoji pour les deux.
 - Favoriser la vue « rich diff » de GitHub pour la capture d’écran servant à illustrer le changement. Pour une meilleure visibilité, agrandir le texte ou réduire la fenêtre avant de faire la capture d’écran. Cela permettra de circonscrire la largeur de l’image. 
