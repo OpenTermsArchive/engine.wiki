@@ -55,14 +55,35 @@ Pour faciliter la cohérence des styles des campagnes emails, il faut toujours d
 - Contextualisation (optionnel)
     - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes, vers les sources les plus autoritatives possible.
 
-## Convention universelle de rédaction des tweets présentant les changements signifiants détectés par OTA-bot
-- Si le changement concerne un document en anglais, il est nécessaire de tweeter en anglais et en français.
+## Tweets
+
+### Langue
+
+- Si le changement concerne un document en anglais, tweeter en anglais et en français.
+- Si le changement concerne un document en français, tweeter en français uniquement.
+- Veiller au bon emploi des guillemets. En anglais, les guillemets sont `“”` (sans espace) en anglais et `« »` en français (avec espace insécable).
+
+### Format
+
+```js
+${emoji} ${description}
+${lien vers le changement}
+#TermsSpotting ${autres hashtags spécifiques}
+${capture d'écran du changement}
+```
+
+- Ouvrir le message par un emoji en rapport avec le changement détecté.
+  - Si le tweet est écrit dans les deux langues, mettre le même émoji pour les deux.
+- Décrire le changement de manière neutre et objective, sans jugement.
 - Utiliser le nom du service accompagné d’un #.
-- Si le changement est susceptible d’être repris et partagé par des personnalités publiques, des organisations de la société civile ou des médias, tagger les comptes dans l’illustration. S’il est impossible de tagger certains comptes, pinger les comptes visés en réponse au tweet. 
-- Ouvrir le message par un emoji en rapport avec le changement détecté. Si le tweet est écrit dans les deux langues, mettre le même émoji pour les deux.
-- Favoriser la vue « rich diff » de GitHub pour la capture d’écran servant à illustrer le changement. Pour une meilleure visibilité, agrandir le texte ou réduire la fenêtre avant de faire la capture d’écran. Cela permettra de circonscrire la largeur de l’image. 
-- Après un retour de ligne, conclure le tweet par #TermsSpotting. Si le changement détecté est susceptible de concerner une communauté d’utilisateurs actifs sur Twitter, veiller à employer des hashtags utilisés par ladite communauté. e.g https://twitter.com/OpenTerms/status/1524777316034953217?s=20&t=CO7MP39f4uZfftob7XzBQg
-- Insérer enfin le lien redirigeant vers le changement présenté après un retour de ligne. Si le changement est conséquent, copier le lien depuis la balise latérale au niveau du changement visible dans l’illustration.
-- Lorsque le changement présenté fait écho à une décision de justice, à celle d’une autorité administrative indépendante ou celle d’une organisation internationale, identifier le compte de l’association (s’il s’agit d’une asso) à l’origine de la poursuite judiciaire et/ou de l’aai, de l’organisation internationale.
-- Ne pas hésiter à apporter du contexte au changement présenté avec le renvoi vers un article de presse en ligne si la situation le permet.
-- Veiller au bon emploi des guillemets. En anglais, les guillemets sont “ ” et en français les guillemets sont « ».
+- Insérer le lien vers le changement présenté après un retour de ligne. Si le changement est conséquent, copier le lien depuis la balise latérale au niveau du changement visible dans l’illustration.
+- Favoriser la vue _rich diff_ de GitHub pour la capture d’écran servant à illustrer le changement.
+  - Pour une meilleure visibilité, agrandir le texte ou réduire la fenêtre avant de faire la capture d’écran. Cela permettra de circonscrire la largeur de l’image.
+- Après un retour de ligne, conclure le tweet par #TermsSpotting.
+- Ne pas hésiter à apporter du contexte au changement présenté avec le renvoi vers un article de presse en ligne si la situation le permet, de préférence dans un tweet en réponse au premier.
+
+### Visibilité
+
+- Si le changement détecté est susceptible de concerner une communauté d’utilisateurs actifs sur Twitter, veiller à employer des hashtags utilisés par ladite communauté.
+- Si le changement est susceptible d’être repris et partagé par des personnalités publiques, des organisations de la société civile ou des médias, identifier les comptes dans l’image d'illustration. S’il est impossible d'identifier certains comptes, les mentionner en réponse au tweet.
+- Lorsque le changement présenté fait écho à une décision de justice, à celle d’une autorité administrative indépendante ou celle d’une organisation internationale, identifier le compte de la structure l’origine de la poursuite.
