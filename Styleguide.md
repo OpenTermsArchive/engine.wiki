@@ -39,21 +39,47 @@ Les emails transactionnels et les formulaires utilisent un layout « blanc » et
 
 Pour faciliter la cohérence des styles des campagnes emails, il faut toujours dupliquer le brouillon disponible correspondant au type de mail que vous souhaitez envoyer. Pensez à reporter les évolutions apportées au template sur le brouillon correspondant et dans toutes les langues.
 
-## Redaction des mémos
+## Memos
 
-### Format
+### Format in English
+
+- **Title**
+- _Service · Document · Date Modified_
+- Body text
+    - Describe changes in a neutral, objective, non-judgmental manner.
+        - Write in the past tense (e.g., “added”, “removed”…).
+        - Bolden the most important point.
+        - Do not repeat the date, it is already in the metadata.
+    - Systematically add a link to the diff on this action verb.
+        - Title of the link: “See the change”.
+        - Avoid verbs like “announce”, because most of the time the changes detected are not announced.
+    - Do not hesitate to quote the new text.
+        - Do not italicise citations, use quotes.
+        - Minimise the length of citations because legal text is often very wordy.
+        - Only quote the text before modification if it is strictly necessary to understand the change, to reduce the risk of confusion and length.
+    - If you write in a different language than the detected change, always look for citations in the version of the document that matches the language of writing if it exists instead of translating them yourself.
+- Contextualisation (optional)
+    - Body text in a new paragraph: contextualisation with external links to the most authoritative sources available.
+
+### Format en français
 
 - **Titre**
 - _Service · Document · Date de modification_
 - Corps du texte
-    - Description des changements au passé composé (par exemple « a ajouté », « a retiré »…).
-    - Lien systématique vers le diff sur le verbe d’action. Titre du lien : « Voir le changement ». On évite les verbes « annoncer » et équivalents, car la plupart du temps les changements détectés ne sont justement pas annoncés.
-    - Citations bienvenues, mais on essaie de minimiser leur longueur car le texte juridique est souvent très verbeux.
-    - Mettre en gras le point le plus important.
-    - Ne pas mettre les citations en italique.
-    - Pour la version anglaise, chercher les citations dans la version originale.
+    - Décrire les changements de manière neutre et objective, sans jugement.
+        - Écrire au passé composé (par exemple : « a ajouté », « a retiré »…).
+        - Mettre en gras le point le plus important.
+        - Ne pas rappeler la date, elle est déjà dans les métadonnées.
+    - Ajouter systématiquement un lien vers le diff sur ce verbe d’action.
+        - Titre du lien : « Voir le changement ».
+        - Éviter les verbes « annoncer » et équivalents, car la plupart du temps les changements détectés ne sont justement pas annoncés.
+    - Ne pas hésiter à citer le nouveau texte.
+        - Ne pas mettre les citations en italique, utiliser des guillemets. En anglais, les guillemets sont `“”` (sans espace) en anglais et `« »` en français (avec espace insécable).
+        - Minimiser la longueur des citations car le texte juridique est souvent très verbeux.
+        - Ne citer le texte avant modification que s'il est strictement nécessaire à la compréhension du changement, pour réduire les risques de confusion et la longueur.
+    - Si vous écrivez dans une langue différente de celle de la modification détectée, recherchez toujours les citations dans la version du document qui correspond à la langue d'écriture (si elle existe) au lieu de les traduire vous-même.
 - Contextualisation (optionnel)
-    - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes, vers les sources les plus autoritatives possible.
+    - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes vers les sources les plus autoritatives possible.
 
 ## Tweets
 
