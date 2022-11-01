@@ -29,16 +29,6 @@
 + Open Terms Archive permet aux parlementaires de suivre l'application de leurs lois.
 ```
 
-## Habillage des courriels
-
-### Utilisation des différents layouts
-
-Les emails transactionnels et les formulaires utilisent un layout « blanc » et les contenus écrits par des humains (par exemple les Mémos ou les invitations aux démos) utilisent un layout « noir ».
-
-### Cohérence des styles
-
-Pour faciliter la cohérence des styles des campagnes emails, il faut toujours dupliquer le brouillon disponible correspondant au type de mail que vous souhaitez envoyer. Pensez à reporter les évolutions apportées au template sur le brouillon correspondant et dans toutes les langues.
-
 ## Memos
 
 ### Format in English
@@ -80,6 +70,16 @@ Pour faciliter la cohérence des styles des campagnes emails, il faut toujours d
     - Si vous écrivez dans une langue différente de celle de la modification détectée, recherchez toujours les citations dans la version du document qui correspond à la langue d'écriture (si elle existe) au lieu de les traduire vous-même.
 - Contextualisation (optionnel)
     - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes vers les sources les plus autoritatives possible.
+
+## Habillage des courriels
+
+### Utilisation des différents layouts
+
+Les emails transactionnels et les formulaires utilisent un layout « blanc » et les contenus écrits par des humains (par exemple les Mémos ou les invitations aux démos) utilisent un layout « noir ».
+
+### Cohérence des styles
+
+Pour faciliter la cohérence des styles des campagnes emails, il faut toujours dupliquer le brouillon disponible correspondant au type de mail que vous souhaitez envoyer. Pensez à reporter les évolutions apportées au template sur le brouillon correspondant et dans toutes les langues.
 
 ## Tweets
 
