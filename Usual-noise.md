@@ -234,3 +234,32 @@ Add `executeClientScript: true` in your declaration file.
   }
 }
 ```
+
+## Language links
+
+Language links are irrelevant and are likely to change
+
+### Examples
+
+- https://github.com/OpenTermsArchive/france-elections-versions/commit/41af8ca97b9c3a515e84b062bd19a68b44cc71dc
+- https://github.com/OpenTermsArchive/france-elections-versions/commit/83e2765ab63e036b8c73e9690b002eb7f8a9a758
+
+## Blinking relative dates
+
+Some services will generate relative dates, such as “last modified 23 days ago”. Obviously, these change frequently.
+
+They should be replaced by an absolute date. Most of the time, this absolute date is available as an attribute of the HTML element and you can replace its contents with a filter.
+
+## Query parameters changes
+
+### Examples
+
+- https://github.com/OpenTermsArchive/france-elections-versions/commit/38f1740c3c32428335800135452ddd845b844fff
+
+## Whitespaces changes
+
+Empty lines that are added or removed.
+
+### Examples
+
+- https://github.com/OpenTermsArchive/france-elections-versions/commit/7f0acd0410680fcde45cf860dada6d207bafc0b3#diff-1bcc70b33d5c2805d555eeab515256479271d4250e32bc197e14d9a7907ac5ee
