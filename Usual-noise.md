@@ -1,17 +1,19 @@
 Generally speaking, noises are unwanted content in versions. You will find in this page the different types of noise that we have encountered.
 
-### Irrelevant content
+## Irrelevant content
 
-The first type of noise we try to remove is content that is not **relevant legally speaking**, and that harms **document readability**.
+Content that is not related to the terms.
 
-**CSS selectors** are a first step as they permit to select an area instead of the whole page, but they let pass through content such as headers, footers, buttons, drop-down lists...
+**CSS selectors** are a first step as they permit to select an area instead of the whole page, but they let pass through content such as headers, footers, buttons, drop-down lists…
 
 **Filtering** permits to get rid of the remaining irrelevant content.
 
-#### Example with a drop-down
+### Example with a drop-down
+
 A drop-down list let user select which document he would like to see but this list doesn't interest us in the final document.
 
 **HTML file**
+
 ```html
 <div class="filter-holder">
   <select class="filter-options">
@@ -23,66 +25,80 @@ A drop-down list let user select which document he would like to see but this li
 </div>
 <h1>Reddit User Agreement</h1>
 ```
+
 **Markdown file**
+
 ```
 User Agreement Privacy Policy Content Policy Broadcasting Content Policy Moderator Guidelines Transparency Report 2017 Transparency Report 2018 Guidelines for Law Enforcement Transparency Report 2019
 
 Reddit User Agreement
 =====================
 ```
+
 **Wished Markdown file**
+
 ```
 
 Reddit User Agreement
 =====================
 ```
+
 **Filter in Javascript**
+
 ```javascript
 export function removeOptionsList(document) {
   document.querySelectorAll('.filter-holder').forEach(element => element.remove());
 }
 ```
 
----
+## Invisible HTML elements
 
-### Invisible HTML elements
+Elements that are invisible in the original page that become visible in the version or that otherwise disrupt version rendering.
 
-The second type of noise we try to remove are **elements invisible in the original HTML page** that **become visible in Markdown** or that **disrupt Markdown rendering**.
+These elements were usually hidden in the original page via CSS stylesheets.
 
-- **Invisible elements that become visible in Markdown** are usually hidden in the original page via CSS stylesheets.
+### Example with an invisible paragraph
 
-#### Example with a invisible paragraph
-An invisible paragraph (with display:none style) visible in the Markdown.
+An invisible paragraph (with `display: none` style) appearing in the version:
 
 **HTML file**
+
 ```html
 <h1>Twitter Terms of Service</h1>
 <p style="display: none;">goglobalwithtwitterbanner</p>
 ```
+
 **Markdown file**
+
 ```
 Twitter Terms of Service
 ========================
 goglobalwithtwitterbanner
 ```
+
 **Wished Markdown file**
+
 ```
 Twitter Terms of Service
 ========================
 ```
+
 **Filter in Javascript**
+
 ```javascript
 export function removeNotDisplayedElements(document) {
   document.querySelectorAll('[style="display: none;"]').forEach(element => element.remove());
 }
 ```
 
-- **Invisible elements that disrupt Markdown rendering** usually do so by being taken into account by HTML to Markdown conversion, whereas they were not in the original page.
+Invisible elements that disrupt Markdown rendering usually do so by being taken into account by HTML to Markdown conversion, whereas they were not in the original page.
 
-#### Example with invisible links
+### Example with invisible links
+
 Invisible links disrupts numbering.
 
 **HTML file**
+
 ```html
 <h2>AGREEMENT</h2>
 <ol>
@@ -97,7 +113,9 @@ Invisible links disrupts numbering.
   <li>
 </ol>
 ```
+
 **Markdown file**
+
 ```
 AGREEMENT
 ---------
@@ -106,7 +124,9 @@ AGREEMENT
 
 5.  Term, Terms and Termination
 ```
+
 **Wished Markdown file**
+
 ```
 AGREEMENT
 ---------
@@ -115,7 +135,9 @@ AGREEMENT
 
 2.  Term, Terms and Termination
 ```
+
 **Filter in Javascript**
+
 ```javascript
 export function numberListCorrectly(document) {
   document.querySelectorAll('ol')
@@ -124,29 +146,36 @@ export function numberListCorrectly(document) {
       .map(element => element.remove()));
 }
 ```
----
 
-### Content generating frequent and legally irrelevant changes
+## Content generating frequent and legally irrelevant changes
 
-The third type of noise we try to remove is **content whose changes are both too frequent and legally irrelevant**.
-We found that those contents are usually hypertext links, since two links can point to the same website yet they can be written differently. A case in point are links passing parameters : a change in parameters will not change where the link point at.
+Content whose changes are both too frequent and legally irrelevant.
+We found that those contents are usually hypertext links, since two links can point to the same website yet they can be written differently. A case in point are links passing parameters: a change in parameters will not change where the link point at.
 
-#### Example with a link parameter
-A link has a parameter 'h=' changing too frequently and irrelevant to the adress the link point to.
+### Example with a link parameter
+
+A link has a parameter `h=` changing too frequently and irrelevant to the address the link points to.
 
 **HTML file**
+
 ```html
 You can only use our copyrights or <a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fen.facebookbrand.com%2Ftrademarks%2F&amp;h=AT0_izDHO3yJuXJuJJeWQyJFVilQqIDOA3oMwr51t6gEq1q4UbyH2VtU7UhNzhg1LH0YzUHAjw0TADuoufWgb_YEuzoFpvyIR8_4rkUfjDXxUw3q1KmpsYL_H3C4OIm3xHzrUZRatmWQ6PAk">trademarks (or any similar marks)</a>
 ```
+
 **Markdown file**
+
 ```
 You can only use our copyrights or [trademarks (or any similar marks)](https://l.facebook.com/l.php?u=https%3A%2F%2Fen.facebookbrand.com%2Ftrademarks%2F&h=AT1XEFWtw25SbFSSD7W2MOS1LQIsUwaUrq4qh5dNmI21qm42JE5lUiv9g8MsTSnvi3DjYfJxOPoBxEKyBQjo7qkxfcUkDzedQzBLWgGJYWC6CwDBI0S5pefB4oiuh8Jo63phreoUKQ3BF4O5)
 ```
+
 **Wished Markdown file**
+
 ```
 You can only use our copyrights or [trademarks (or any similar marks)](https://l.facebook.com/l.php?u=https%3A%2F%2Fen.facebookbrand.com%2Ftrademarks%2F)
 ```
+
 **Filter in Javascript**
+
 ```javascript
 export function cleanUrls(document) {
   const links = document.querySelectorAll('[href*="https://l.facebook.com/l.php?"]');
@@ -155,24 +184,24 @@ export function cleanUrls(document) {
   });
 }
 ```
----
 
-### Email Adresse Obfuscation blink
+## Email address obfuscation
 
-Some services use [Cloudflare Email Address Obfuscation](https://support.cloudflare.com/hc/en-us/articles/200170016-What-is-Email-Address-Obfuscation-) to help in spam prevention by hiding email addresses from harvesters and others bots while remaining visible to the site visitors.
+Some services use services such as [Cloudflare Email Address Obfuscation](https://support.cloudflare.com/hc/en-us/articles/200170016-What-is-Email-Address-Obfuscation-) to help in spam prevention by hiding email addresses from harvesters and others bots while remaining visible to the site visitors.
 
 If we don't wait until the document is loaded and scripts are executed we can record the following type of blink.
 
-#### Exemple of recorded blink
+### Example of recorded blink
 
 **HTML file**
+
 ```html
 <a href="mailto:dpo.airmalta@airmalta.com">dpo.airmalta@airmalta.com</a>
 ```
 
 **Recorded blink on Markdown file**
 
-2 successive versions of Markdown recorded versions.
+Two successive versions of Markdown recorded versions:
 
 ```markdown
 [dpo.a\[email protected\]](https://airmalta.com/cdn-cgi/l/email-protection#removed).
@@ -183,11 +212,12 @@ If we don't wait until the document is loaded and scripts are executed we can re
 ```
 
 **Wished Markdown file**
+
 ```
-[dpo.airmalta\[email protected\]](https://airmalta.com/cdn-cgi/l/email-protection#removed).
+[\[email protected\]](https://airmalta.com/cdn-cgi/l/email-protection#removed).
 ```
 
-#### Solution
+### Solution
 
 Add `executeClientScript: true` in your declaration file.
 
