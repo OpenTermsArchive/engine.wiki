@@ -55,6 +55,7 @@
     - If you write in a different language than the detected change, always look for citations in the version of the document that matches the language of writing if it exists instead of translating them yourself.
 - Contextualisation (optional)
     - Body text in a new paragraph: contextualisation with external links to the most authoritative sources available.
+    - For example, explain which wider problems are tackled by this policy change, or give a historical perspective on the change.
 
 #### Example
 
@@ -92,6 +93,7 @@ Source: [June 23, 2022 Memo on French Elections](https://sh1.sendinblue.com/aijg
     - Si vous écrivez dans une langue différente de celle de la modification détectée, recherchez toujours les citations dans la version du document qui correspond à la langue d'écriture (si elle existe) au lieu de les traduire vous-même.
 - Contextualisation (optionnel)
     - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes vers les sources les plus autoritatives possible.
+    - Par exemple, expliquer quels problèmes plus larges sont traités par ce changement de politique, ou donner une perspective historique.
 
 #### Exemple
 
