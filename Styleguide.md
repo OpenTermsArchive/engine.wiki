@@ -34,7 +34,12 @@
 ### Format in English
 
 - **Title**
-- _Service · Document · Date Modified_
+  - Write a short declarative sentence to highlight the key change. 240 characters maximum.
+  - Use the name of the service as the subject.
+  - Prefer active phrasings over passive (“Meta expands reach” rather than “Reach expanded by Meta”).
+  - Describe the policy change, not the name of the document. This information will be given in the metadata below.
+  - Use no punctuation.
+- _Service ‧ Terms Type · Date Modified_
 - Body text
     - Describe changes in a neutral, objective, non-judgmental manner.
         - Write in the past tense (e.g., “added”, “removed”…).
@@ -66,7 +71,12 @@ Source: [June 23, 2022 Memo on French Elections](https://sh1.sendinblue.com/aijg
 ### Format en français
 
 - **Titre**
-- _Service · Document · Date de modification_
+  - Rédiger une courte phrase déclarative pour mettre en avant le changement clé. 240 caractères maximum.
+  - Utiliser le nom du service comme sujet.
+  - Préférer les formulations actives aux formulations passives (« Meta étend la portée de… » plutôt que « La portée de… est étendue par Meta »).
+  - Décrire le changement de conditions et non le nom du document. Cette information sera donnée dans les métadonnées.
+  - Ne pas mettre de ponctuation.
+- _Service ‧ Type de termes · Date de modification_
 - Corps du texte
     - Décrire les changements de manière neutre et objective, sans jugement.
         - Écrire au passé composé (par exemple : « a ajouté », « a retiré »…).
