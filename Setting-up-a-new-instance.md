@@ -34,6 +34,8 @@ If self-hosted but managed by the OTA Core Team:
 - Create a new repo from template, called `$instanceId-declarations`.
 - Give write rights on the repo to the maintenance team.
 
+You should take a look at the [collection bootstrap script](https://github.com/OpenTermsArchive/template-declarations).
+
 ### About section
 
 - Set the description: “Declarations for $SCOPE. Maintained by $MAINTAINER.”
