@@ -34,7 +34,7 @@ If self-hosted but managed by the OTA Core Team:
 - Create a new repo from template, called `$instanceId-declarations`.
 - Give write rights on the repo to the maintenance team.
 
-You should take a look at the [declarations bootstrap script](https://github.com/OpenTermsArchive/template-declarations).
+You should take a look at the [template declarations](https://github.com/OpenTermsArchive/template-declarations).
 
 ### About section
 
@@ -47,6 +47,8 @@ You should take a look at the [declarations bootstrap script](https://github.com
 
 - Create a new repo from template, called `$instanceId-snapshots`.
 - Give write rights on the repo to the maintenance team.
+
+You should take a look at the [template snapshots](https://github.com/openTermsArchive/template-snapshots).
 
 ### About section
 
