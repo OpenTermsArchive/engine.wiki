@@ -69,6 +69,8 @@ _These settings aim at minimising the otherwise overwhelming amount of informati
 - Create a new repo from template, called `$instanceId-versions`.
 - Give write rights on the repo to the maintenance team.
 
+You should take a look at the [template versions](https://github.com/OpenTermsArchive/template-versions).
+
 ### About section
 
 - Set the description: “Documents versions for $SCOPE. Maintained by $MAINTAINER.”
