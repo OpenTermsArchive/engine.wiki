@@ -17,7 +17,7 @@ If self-hosted but managed by the OTA Core Team:
 
 - Server:
 	- public IP address or domain name
-	- deployment [SSH key](https://github.com/ota-bot.keys) loaded in `authorized_keys`
+	- deployment SSH key loaded in `authorized_keys`
 	- username to connect with over SSH
 	- user must have rights to `sudo`
 - Deployment:
