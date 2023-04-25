@@ -90,16 +90,16 @@ Note: user must have rights to sudo
 	- `SERVER_FINGERPRINT`: obtained with `ssh-keyscan -t ed25519 ${serverAdress}`
 	- `SERVER_SSH_KEY`: paste the previously generated server key
 
-## On your machine
+### On your machine
 - Create server key file `touch ~/.ssh/ssh-key-${instanceId}`
 - Fill it with previously generated server key `nano ~/.ssh/ssh-key-${instanceId}`
 - Change permissions `chmod 600 ~/.ssh/ssh-key-${instanceId}`
 - Add private key to the SSH authentication agent `ssh-add ~/.ssh/ssh-key-${instanceId}`
 
-## On safety box
+### On safety box
 - Add a new entry `OTA-Bot SSH key` with public and private keys attached
 
-## On declarations repository
+### On declarations repository
 - Fill `deployment/inventory.yml` 
 	- `${serverIp}` (example: 162.19.74.224)
 	- `ansible_user: ${ansibleUser}` (example debian)
