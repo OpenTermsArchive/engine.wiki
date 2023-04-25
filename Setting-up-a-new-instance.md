@@ -101,6 +101,6 @@ Note: user must have rights to sudo
 
 ### On declarations repository
 - Fill `deployment/inventory.yml` 
-	- `${serverIp}` (example: 162.19.74.224)
-	- `ansible_user: ${ansibleUser}` (example debian)
-	- `ed25519_fingerprint: ${serverFingerprint}` (example AAAAC3NzaC1lZDI1NTE5AAAAIJkjE1KIbUcoClK+iKLR5ZvmdXMD/eXWghHdenFeJz4c obtained with `ssh-keyscan -t ed25519 ${serverAdress}`)
+	- `${serverIp}` (example: `162.19.74.224`)
+	- `ansible_user: ${ansibleUser}` (example `debian`)
+	- `ed25519_fingerprint: ${serverFingerprint}` (example `AAAAC3NzaC1lZDI1NTE5AAAAIJkjE1KIbUcoClK+iKLR5ZvmdXMD/eXWghHdenFeJz4cà obtained with `ssh-keyscan -t ed25519 ${serverAdress}`)
