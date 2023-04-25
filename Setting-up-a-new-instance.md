@@ -76,7 +76,7 @@ _These settings aim at minimising the otherwise overwhelming amount of informati
 
 ### On the server
 
-- Connect to the server `ssh ${username}@${serverAdress}` (the username is often `debian` or `ubuntu`)
+- Connect to the server `ssh ${username}@${serverIp}` (the username is often `debian` or `ubuntu`)
 - Create SSH key `ssh-keygen -q -N "" -f ~/.ssh/ota-deploy``
 - Add public key to authorized_keys `cat ~/.ssh/ota-deploy.pub >> authorized_keys`
 	- Display the public key `cat ~/.ssh/ota-deploy.pub` and keep it temporarily for the next steps
@@ -87,7 +87,7 @@ Note: user must have rights to sudo
 
 ### On GitHub declarations repository settings
 - Create GitHub [secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-encrypted-secrets-for-a-repository)
-	- `SERVER_FINGERPRINT`: obtained with `ssh-keyscan -t ed25519 ${serverAdress}`
+	- `SERVER_FINGERPRINT`: obtained with `ssh-keyscan -t ed25519 ${serverIp}`
 	- `SERVER_SSH_KEY`: paste the previously generated server key
 
 ### On your machine
@@ -102,5 +102,18 @@ Note: user must have rights to sudo
 ### On declarations repository
 - Fill `deployment/inventory.yml` 
 	- `${serverIp}` (example: `162.19.74.224`)
-	- `ansible_user: ${ansibleUser}` (example `debian`)
-	- `ed25519_fingerprint: ${serverFingerprint}` (example `AAAAC3NzaC1lZDI1NTE5AAAAIJkjE1KIbUcoClK+iKLR5ZvmdXMD/eXWghHdenFeJz4cà obtained with `ssh-keyscan -t ed25519 ${serverAdress}`)
+	- `ansible_user: ${ansibleUser}` (example: `debian`)
+	- `ed25519_fingerprint: ${serverFingerprint}` (example: `AAAAC3NzaC1lZDI1NTE5AAAAIJkjE1KIbUcoClK+iKLR5ZvmdXMD/eXWghHdenFeJz4c` obtained with `ssh-keyscan -t ed25519 ${serverIp}`)
+
+- - -
+
+## Test
+
+### Localy
+
+- cd `path/to/${instanceId-declarations}/deployment`
+- `ansible-playbook opentermsarchive.deployment.deploy`
+
+### Via GitHub actions
+
+- Check `deploy` action on declarations respository
