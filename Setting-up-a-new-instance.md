@@ -96,9 +96,6 @@ Note: user must have rights to sudo
 - Change permissions `chmod 600 ~/.ssh/ssh-key-<INSTANCE_ID>`
 - Add private key to the SSH authentication agent `ssh-add ~/.ssh/ssh-key-<INSTANCE_ID>`
 
-### On safety box
-- Add a new entry `OTA-Bot SSH key` with public and private keys attached
-
 ### On declarations repository
 - Fill `deployment/inventory.yml` 
 	- `<SERVER_IP>` (example: `162.19.74.224`)
