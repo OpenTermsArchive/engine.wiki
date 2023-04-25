@@ -1,86 +1,106 @@
-## Necessary information
+## Define the necessary information
 
-- Scope of the documents:
-	- Target in 3 words maximum (examples: “Largest global platforms”; “Dating apps”; “European mobility services”…)
-	- Examples of targeted services
-	- Jurisdiction
-	- Language
-	- Main document types
-	- Any other focus: industry type…
-- Expected number of services.
-- Name of the maintaining entity.
-- Branding name of the instance.
+- Branding name of the collection (as short as possible, examples: “Largest global platforms”; “Dating apps”; “European mobility services”…)
+- Instance ID
+- Languages
+- Jurisdictions
+- Maintainers (name, logo, url)
+- Number of services
+- Number of documents
+- Industries (in few words, example: “Services needed to operate the Open Terms Archive engine“)
 
-## Deployment
+- - -
 
-If self-hosted but managed by the OTA Core Team:
+## Setup GitHub maintenance team
 
-- Server:
-	- public IP address or domain name
-	- deployment SSH key loaded in `authorized_keys`
-	- username to connect with over SSH
-	- user must have rights to `sudo`
-- Deployment:
-	- GitHub handles of individual maintainers, so we can give them proper rights.
+- [Create a new team](https://github.com/orgs/OpenTermsArchive/new-team)
+- Add [OTA-Bot](https://github.com/OTA-Bot) (mandatory) and selected members to the team
 
-## Core contribution facilitation
+- - -
 
-- Define instance ID.
-- Create maintenance team.
-- Add OTA-Bot to the maintenance team.
+## Create repositories
 
-## Declarations
+### Declarations
 
-- Create a new repo from template, called `$instanceId-declarations`.
+- Create a new repo from [declarations template](https://github.com/OpenTermsArchive/template-declarations), called `$instanceId-declarations`.
 - Give write rights on the repo to the maintenance team.
 
-You should take a look at the [template declarations](https://github.com/OpenTermsArchive/template-declarations).
-
-### About section
+#### Fill the about section
 
 - Set the description: “Declarations for $SCOPE. Maintained by $MAINTAINER.”
 - Set website: https://opentermsarchive.org
 - Add the following tags: `terms-of-service`, `terms-of-service-agreements`, `terms-and-conditions`, `open-terms-archive`.
 - Uncheck “Releases”, “Packages” and “Environments”.
 
-## Snapshots
+### Snapshots
 
-- Create a new repo from template, called `$instanceId-snapshots`.
+- Create a new repo from [snapshots template](https://github.com/openTermsArchive/template-snapshots), called `$instanceId-snapshots`.
 - Give write rights on the repo to the maintenance team.
 
-You should take a look at the [template snapshots](https://github.com/openTermsArchive/template-snapshots).
-
-### About section
+#### Fill the about section
 
 - Set the description: “Documents snapshots for $SCOPE. Maintained by $MAINTAINER.”
 - Set website: https://opentermsarchive.org
 - Add the following tags: `terms-of-service`, `terms-of-service-agreements`, `terms-and-conditions`, `open-terms-archive`.
 - Uncheck “Releases”, “Packages” and “Environments”.
 
-### Settings
+#### Define repository settings
 
 _These settings aim at minimising the otherwise overwhelming amount of information and click targets._
 
-- [Features](https://github.com/OpenTermsArchive/dating-snapshots/settings): uncheck “Wikis” and “Projects”.
-- [Actions](https://github.com/OpenTermsArchive/dating-snapshots/settings/actions): Disable Actions.
+- Features: uncheck “Wikis” and “Projects”.
+- Actions: Disable Actions.
 
-## Versions
+### Versions
 
-- Create a new repo from template, called `$instanceId-versions`.
+- Create a new repo from [version template](https://github.com/OpenTermsArchive/template-versions), called `$instanceId-versions`.
 - Give write rights on the repo to the maintenance team.
 
-You should take a look at the [template versions](https://github.com/OpenTermsArchive/template-versions).
-
-### About section
+#### Fill the about section
 
 - Set the description: “Documents versions for $SCOPE. Maintained by $MAINTAINER.”
-- Set website: https://github.com/ambanum/OpenTermsArchive#exploring-the-versions-history
+- Set website: https://docs.opentermsarchive.org/how-to/navigate-history/
 - Add the following tags: `terms-of-service`, `terms-of-service-agreements`, `terms-and-conditions`, `open-terms-archive`.
 - Uncheck “Packages” and “Environments”.
 
-### Settings
+#### Define repository settings
 
 _These settings aim at minimising the otherwise overwhelming amount of information and click targets._
 
-- [Features](https://github.com/OpenTermsArchive/dating-snapshots/settings): uncheck “Wikis” and “Projects”.
-- [Actions](https://github.com/OpenTermsArchive/dating-snapshots/settings/actions): Disable Actions.
+- Features: uncheck “Wikis” and “Projects”.
+- Actions: Disable Actions.
+
+- - -
+
+## Setup deployment
+
+### On the server
+
+- Connect to the server `ssh ${username}@${serverAdress}` (the username is often `debian` or `ubuntu`)
+- Create SSH key `ssh-keygen -q -N "" -f ~/.ssh/ota-deploy``
+- Add public key to authorized_keys `cat ~/.ssh/ota-deploy.pub >> authorized_keys`
+	- Display the public key `cat ~/.ssh/ota-deploy.pub` and keep it temporarily for the next steps
+- Add private key to the SSH authentication agent `ssh-add ~/.ssh/ota-deploy.pub`
+	- Display the private key `cat ~/.ssh/ota-deploy` and keep it temporarily for the next steps
+
+Note: user must have rights to sudo
+
+### On GitHub declarations repository settings
+- Create GitHub [secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-encrypted-secrets-for-a-repository)
+	- `SERVER_FINGERPRINT`: obtained with `ssh-keyscan -t ed25519 ${serverAdress}`
+	- `SERVER_SSH_KEY`: paste the previously generated server key
+
+## On your machine
+- Create server key file `touch ~/.ssh/ssh-key-${instanceId}`
+- Fill it with previously generated server key `nano ~/.ssh/ssh-key-${instanceId}`
+- Change permissions `chmod 600 ~/.ssh/ssh-key-${instanceId}`
+- Add private key to the SSH authentication agent `ssh-add ~/.ssh/ssh-key-${instanceId}`
+
+## On safety box
+- Add a new entry `OTA-Bot SSH key` with public and private keys attached
+
+## On declarations repository
+- Fill `deployment/inventory.yml` 
+	- `${serverIp}` (example: 162.19.74.224)
+	- `ansible_user: ${ansibleUser}` (example debian)
+	- `ed25519_fingerprint: ${serverFingerprint}` (example AAAAC3NzaC1lZDI1NTE5AAAAIJkjE1KIbUcoClK+iKLR5ZvmdXMD/eXWghHdenFeJz4c obtained with `ssh-keyscan -t ed25519 ${serverAdress}`)
