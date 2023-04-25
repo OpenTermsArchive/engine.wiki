@@ -22,24 +22,24 @@
 
 ### Declarations
 
-- Create a new repo from [declarations template](https://github.com/OpenTermsArchive/template-declarations), called `$instanceId-declarations`.
+- Create a new repo from [declarations template](https://github.com/OpenTermsArchive/template-declarations), called `<INSTANCE_ID>-declarations`.
 - Give write rights on the repo to the maintenance team.
 
 #### Fill the about section
 
-- Set the description: “Declarations for $SCOPE. Maintained by $MAINTAINER.”
+- Set the description: “Declarations for `<SCOPE>`. Maintained by `<MAINTAINER>`.”
 - Set website: https://opentermsarchive.org
 - Add the following tags: `terms-of-service`, `terms-of-service-agreements`, `terms-and-conditions`, `open-terms-archive`.
 - Uncheck “Releases”, “Packages” and “Environments”.
 
 ### Snapshots
 
-- Create a new repo from [snapshots template](https://github.com/openTermsArchive/template-snapshots), called `$instanceId-snapshots`.
+- Create a new repo from [snapshots template](https://github.com/openTermsArchive/template-snapshots), called `<INSTANCE_ID>-snapshots`.
 - Give write rights on the repo to the maintenance team.
 
 #### Fill the about section
 
-- Set the description: “Documents snapshots for $SCOPE. Maintained by $MAINTAINER.”
+- Set the description: “Documents snapshots for `<SCOPE>`. Maintained by `<MAINTAINER>`.”
 - Set website: https://opentermsarchive.org
 - Add the following tags: `terms-of-service`, `terms-of-service-agreements`, `terms-and-conditions`, `open-terms-archive`.
 - Uncheck “Releases”, “Packages” and “Environments”.
@@ -53,12 +53,12 @@ _These settings aim at minimising the otherwise overwhelming amount of informati
 
 ### Versions
 
-- Create a new repo from [version template](https://github.com/OpenTermsArchive/template-versions), called `$instanceId-versions`.
+- Create a new repo from [version template](https://github.com/OpenTermsArchive/template-versions), called `<INSTANCE_ID>-versions`.
 - Give write rights on the repo to the maintenance team.
 
 #### Fill the about section
 
-- Set the description: “Documents versions for $SCOPE. Maintained by $MAINTAINER.”
+- Set the description: “Documents versions for `<SCOPE>`. Maintained by `<MAINTAINER>`.”
 - Set website: https://docs.opentermsarchive.org/how-to/navigate-history/
 - Add the following tags: `terms-of-service`, `terms-of-service-agreements`, `terms-and-conditions`, `open-terms-archive`.
 - Uncheck “Packages” and “Environments”.
@@ -76,8 +76,8 @@ _These settings aim at minimising the otherwise overwhelming amount of informati
 
 ### On the server
 
-- Connect to the server `ssh ${username}@${serverIp}` (the username is often `debian` or `ubuntu`)
-- Create SSH key `ssh-keygen -q -N "" -f ~/.ssh/ota-deploy``
+- Connect to the server `ssh <USERNAME>@<SERVER_IP>` (the username is often `debian` or `ubuntu`)
+- Create SSH key `ssh-keygen -q -N "" -f ~/.ssh/ota-deploy`
 - Add public key to authorized_keys `cat ~/.ssh/ota-deploy.pub >> authorized_keys`
 	- Display the public key `cat ~/.ssh/ota-deploy.pub` and keep it temporarily for the next steps
 - Add private key to the SSH authentication agent `ssh-add ~/.ssh/ota-deploy.pub`
@@ -87,23 +87,23 @@ Note: user must have rights to sudo
 
 ### On GitHub declarations repository settings
 - Create GitHub [secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-encrypted-secrets-for-a-repository)
-	- `SERVER_FINGERPRINT`: obtained with `ssh-keyscan -t ed25519 ${serverIp}`
+	- `SERVER_FINGERPRINT`: obtained with `ssh-keyscan -t ed25519 <SERVER_IP>`
 	- `SERVER_SSH_KEY`: paste the previously generated server key
 
 ### On your machine
-- Create server key file `touch ~/.ssh/ssh-key-${instanceId}`
-- Fill it with previously generated server key `nano ~/.ssh/ssh-key-${instanceId}`
-- Change permissions `chmod 600 ~/.ssh/ssh-key-${instanceId}`
-- Add private key to the SSH authentication agent `ssh-add ~/.ssh/ssh-key-${instanceId}`
+- Create server key file `touch ~/.ssh/ssh-key-<INSTANCE_ID>`
+- Fill it with previously generated server key `nano ~/.ssh/ssh-key-<INSTANCE_ID>`
+- Change permissions `chmod 600 ~/.ssh/ssh-key-<INSTANCE_ID>`
+- Add private key to the SSH authentication agent `ssh-add ~/.ssh/ssh-key-<INSTANCE_ID>`
 
 ### On safety box
 - Add a new entry `OTA-Bot SSH key` with public and private keys attached
 
 ### On declarations repository
 - Fill `deployment/inventory.yml` 
-	- `${serverIp}` (example: `162.19.74.224`)
-	- `ansible_user: ${ansibleUser}` (example: `debian`)
-	- `ed25519_fingerprint: ${serverFingerprint}` (example: `AAAAC3NzaC1lZDI1NTE5AAAAIJkjE1KIbUcoClK+iKLR5ZvmdXMD/eXWghHdenFeJz4c` obtained with `ssh-keyscan -t ed25519 ${serverIp}`)
+	- `<SERVER_IP>` (example: `162.19.74.224`)
+	- `ansible_user: <ANSIBLE_USER>` (example: `debian`)
+	- `ed25519_fingerprint: <SERVER_FINGERPRINT>` (example: `AAAAC3NzaC1lZDI1NTE5AAAAIJkjE1KIbUcoClK+iKLR5ZvmdXMD/eXWghHdenFeJz4c` obtained with `ssh-keyscan -t ed25519 <SERVER_IP>`)
 
 - - -
 
@@ -111,7 +111,7 @@ Note: user must have rights to sudo
 
 ### Localy
 
-- cd `path/to/${instanceId-declarations}/deployment`
+- cd `path/to/<INSTANCE_ID>-declarations/deployment`
 - `ansible-playbook opentermsarchive.deployment.deploy`
 
 ### Via GitHub actions
