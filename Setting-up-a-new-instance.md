@@ -34,6 +34,15 @@ For collections to be included in the Open Terms Archive organisation only. For 
 - Add the following tags: `terms-of-service`, `terms-of-service-agreements`, `terms-and-conditions`, `open-terms-archive`.
 - Uncheck “Releases”, “Packages” and “Environments”.
 
+#### Define repository settings
+
+These settings ease the whole contribution process.
+
+- In the `Pull Requests` section: check only the “Allow squash merging” option, and set it to “Default to pull request title and commit details”.
+- Enable “Allow auto-merge”.
+- Enable “Automatically delete head branches”.
+- In the `Branches` section: add a branch protection rule for `main`, check “Require status checks to pass before merging” and add `validate_modified_declarations` and `validate_schema` as required status checks.
+
 ### Snapshots
 
 - Create a new repo from [snapshots template](https://github.com/openTermsArchive/template-snapshots), called `<collection_id>-snapshots`.
