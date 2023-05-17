@@ -39,6 +39,7 @@
   - Prefer active phrasings over passive (“Meta expands reach” rather than “Reach expanded by Meta”).
   - Describe the policy change, not the name of the document. This information will be given in the metadata below.
   - Use no punctuation.
+  - Do not put a link in the title, in some contexts the whole title is a link.
 - _Service ‧ Terms Type · Date Modified_
 - Body text
     - Describe changes in a neutral, objective, non-judgmental manner.
@@ -77,6 +78,7 @@ Source: [June 23, 2022 Memo on French Elections](https://sh1.sendinblue.com/aijg
   - Préférer les formulations actives aux formulations passives (« Meta étend la portée de… » plutôt que « La portée de… est étendue par Meta »).
   - Décrire le changement de conditions et non le nom du document. Cette information sera donnée dans les métadonnées.
   - Ne pas mettre de ponctuation.
+  - Ne pas mettre de lien dans le titre, dans certains contextes le titre en entier est un lien.
 - _Service ‧ Type de termes · Date de modification_
 - Corps du texte
     - Décrire les changements de manière neutre et objective, sans jugement.
