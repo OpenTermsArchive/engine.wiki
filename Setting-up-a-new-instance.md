@@ -11,15 +11,6 @@
 
 - - -
 
-## Set up the GitHub maintenance team
-
-For collections to be included in the Open Terms Archive organisation only. For third parties, handle rights however you see fit.
-
-- [Create a new team](https://github.com/orgs/OpenTermsArchive/new-team)
-- Add [OTA-Bot](https://github.com/OTA-Bot) (mandatory) and selected members to the team
-
-- - -
-
 ## Create repositories
 
 ### Declarations
@@ -80,6 +71,20 @@ These settings aim at minimising the otherwise overwhelming amount of informatio
 
 - Features: uncheck “Wikis” and “Projects”.
 - Actions: Disable Actions.
+
+- - -
+
+## Set up the GitHub maintenance team
+
+For collections to be included in the Open Terms Archive organisation only. For third parties, handle rights however you see fit.
+
+- [Create a new team](https://github.com/orgs/OpenTermsArchive/new-team)
+- Give it the name of the collection
+- Set as avatar the collection icon from the website
+- Add the collection declarations repository to the team, with “Maintain” access rights
+- Add the snapshots repository to the team, with “Triage” access rights (giving them more would enable them to corrupt data)
+- Add the versions repository to the team, with “Triage” access rights (giving them more would enable them to corrupt data)
+- Add [OTA-Bot](https://github.com/OTA-Bot) (mandatory) and selected members to the team
 
 - - -
 
