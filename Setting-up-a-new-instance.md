@@ -86,6 +86,7 @@ For collections to be included in the Open Terms Archive organisation only. For 
 - Add the snapshots repository to the team, with “Triage” access rights (giving them more would enable them to corrupt data)
 - Add the versions repository to the team, with “Triage” access rights (giving them more would enable them to corrupt data)
 - Add [OTA-Bot](https://github.com/OTA-Bot) (mandatory) and selected members to the team
+- Add the snapshots and versions repositories to the Bots team with Write access
 
 - - -
 
