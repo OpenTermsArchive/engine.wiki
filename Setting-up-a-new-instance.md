@@ -84,7 +84,7 @@ For collections to be included in the Open Terms Archive organisation only. For 
 - Add the declarations repository to the collection team, with “Maintain” access rights
 - Add the snapshots repository to the collection team, with “Triage” access rights (giving them more would enable them to corrupt data)
 - Add the versions repository to the collection team, with “Triage” access rights (giving them more would enable them to corrupt data)
-- Add the snapshots and versions repositories to the Bots team with “Write” access
+- Add the declarations, snapshots and versions repositories to the Bots team with “Write” access
 
 - - -
 
