@@ -16,7 +16,6 @@
 ### Declarations
 
 - Create a new repo from the [declarations template](https://github.com/OpenTermsArchive/template-declarations), called `<collection_id>-declarations`.
-- Give write rights on the repo to the maintenance team.
 
 #### Fill the about section
 
@@ -56,7 +55,6 @@ These settings aim at minimising the otherwise overwhelming amount of informatio
 ### Versions
 
 - Create a new repo from [version template](https://github.com/OpenTermsArchive/template-versions), called `<collection_id>-versions`.
-- Give write rights on the repo to the maintenance team.
 
 #### Fill the about section
 
@@ -82,11 +80,12 @@ For collections to be included in the Open Terms Archive organisation only. For 
 - Give it the name of the collection
 - Set as avatar the collection icon from the website
 - Set as description: “Maintainers of the _Collection name_ collection”
-- Add the collection declarations repository to the team, with “Maintain” access rights
-- Add the snapshots repository to the team, with “Triage” access rights (giving them more would enable them to corrupt data)
-- Add the versions repository to the team, with “Triage” access rights (giving them more would enable them to corrupt data)
-- Add [OTA-Bot](https://github.com/OTA-Bot) (mandatory) and selected members to the team
-- Add the snapshots and versions repositories to the Bots team with Write access
+- Add [OTA-Bot](https://github.com/OTA-Bot) (mandatory)
+- Add selected members to the team
+- Add the declarations repository to the collection team, with “Maintain” access rights
+- Add the snapshots repository to the collection team, with “Triage” access rights (giving them more would enable them to corrupt data)
+- Add the versions repository to the collection team, with “Triage” access rights (giving them more would enable them to corrupt data)
+- Add the snapshots and versions repositories to the Bots team with “Write” access
 
 - - -
 
