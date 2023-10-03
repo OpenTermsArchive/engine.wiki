@@ -94,10 +94,9 @@ For collections to be included in the Open Terms Archive organisation only. For 
 
 - Connect to the server with `ssh <username>@<host>` (example usernames: `debian`, `ubuntu`…)
 - Create a new SSH key: `ssh-keygen -q -N "" -f ~/.ssh/ota-deploy`
-- Change permissions `chmod 600 ~/.ssh/ota-deploy.pub`
 - Add public key to authorized_keys `cat ~/.ssh/ota-deploy.pub >> ~/.ssh/authorized_keys`
 	- Display the public key `cat ~/.ssh/ota-deploy.pub` and keep it temporarily for the next steps
-- Add private key to the SSH authentication agent `ssh-add ~/.ssh/ota-deploy.pub` (start the ssh agent before if necessary `eval \`ssh-agent -s\``)
+- Add private key to the SSH authentication agent `ssh-add ~/.ssh/ota-deploy` (start the ssh agent before if necessary `eval \`ssh-agent -s\``)
 	- Display the private key `cat ~/.ssh/ota-deploy` and keep it temporarily for the next steps
 
 Note: user must have the right to `sudo`.
