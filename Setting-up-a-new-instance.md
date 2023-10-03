@@ -32,6 +32,7 @@ These settings ease the whole contribution process.
 - Enable “Allow auto-merge”.
 - Enable “Automatically delete head branches”.
 - In the `Branches` section: add a branch protection rule for `main`, check “Require status checks to pass before merging” and add `validate_modified_declarations` and `validate_schema` as required status checks.
+- In the `Actions` section, in the `General` submenu: enable "Allow all actions and reusable workflows".
 
 ### Snapshots
 
