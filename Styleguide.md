@@ -34,14 +34,16 @@
 ### Format in English
 
 - **Title**
-  - Write a short declarative sentence to highlight the key change. 240 characters maximum.
+  - Write a short declarative sentence to highlight the key change.
+  - 140 characters maximum.
   - Use the name of the service as the subject.
+  - Write in the present tense.
   - Prefer active phrasings over passive (“Meta expands reach” rather than “Reach expanded by Meta”).
   - Describe the policy change, not the name of the document. This information will be given in the metadata below.
   - Use no punctuation.
   - Do not put a link in the title because in some reuse contexts the entire title is a link to the memo.
-- _Service ‧ Terms Type · Date Modified_
-- Body text
+- _Service ‧ Terms Type · Jurisdiction · Date Modified_
+- **Body text**
     - Describe changes in a neutral, objective, non-judgmental manner.
         - Write in the past tense (e.g., “added”, “removed”…).
         - Bolden the most important point.
@@ -54,7 +56,7 @@
         - Minimise the length of citations because legal text is often very wordy.
         - Only quote the text before modification if it is strictly necessary to understand the change, to reduce the risk of confusion and length.
     - If you write in a different language than the detected change, always look for citations in the version of the document that matches the language of writing if it exists instead of translating them yourself.
-- Contextualisation (optional)
+- **Contextualisation** (optional)
     - Body text in a new paragraph: contextualisation with external links to the most authoritative sources available.
     - For example, explain which wider problems are tackled by this policy change, or give a historical perspective on the change.
 
@@ -73,14 +75,16 @@ Source: [June 23, 2022 Memo on French Elections](https://sh1.sendinblue.com/aijg
 ### Format en français
 
 - **Titre**
-  - Rédiger une courte phrase déclarative pour mettre en avant le changement clé. 240 caractères maximum.
+  - Rédiger une courte phrase déclarative pour mettre en avant le changement clé.
+  - 140 caractères maximum.
   - Utiliser le nom du service comme sujet.
+  - Écrire au présent.
   - Préférer les formulations actives aux formulations passives (« Meta étend la portée de… » plutôt que « La portée de… est étendue par Meta »).
   - Décrire le changement de conditions et non le nom du document. Cette information sera donnée dans les métadonnées.
   - Ne pas mettre de ponctuation.
   - Ne pas mettre de lien dans le titre parceque dans certains contextes de réutilisation le titre en entier est un lien vers le mémo.
-- _Service ‧ Type de termes · Date de modification_
-- Corps du texte
+- _Service ‧ Type de termes · Juridiction · Date de modification_
+- **Corps du texte**
     - Décrire les changements de manière neutre et objective, sans jugement.
         - Écrire au passé composé (par exemple : « a ajouté », « a retiré »…).
         - Mettre en gras le point le plus important.
@@ -93,7 +97,7 @@ Source: [June 23, 2022 Memo on French Elections](https://sh1.sendinblue.com/aijg
         - Minimiser la longueur des citations car le texte juridique est souvent très verbeux.
         - Ne citer le texte avant modification que s'il est strictement nécessaire à la compréhension du changement, pour réduire les risques de confusion et la longueur.
     - Si vous écrivez dans une langue différente de celle de la modification détectée, recherchez toujours les citations dans la version du document qui correspond à la langue d'écriture (si elle existe) au lieu de les traduire vous-même.
-- Contextualisation (optionnel)
+- **Contextualisation** (optionnel)
     - Corps du texte dans un nouveau paragraphe : contextualisation avec liens externes vers les sources les plus autoritatives possible.
     - Par exemple, expliquer quels problèmes plus larges sont traités par ce changement de politique, ou donner une perspective historique.
 
